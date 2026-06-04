@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+.header{
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:aquamarine
+}
+.main{
+    height:80vh;
+    background-color: aqua;
+}
+
+
+.navBaar{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+     
+}
+.navBaar li{
+    display: flex;
+    justify-content: space-evenly
+
+}
+.navBaar li a{
+    text-decoration: none;
+    justify-content: space-around;
+    color:black;
+}
+.footer{
+    background-color: rgb(69, 68, 68);
+    height: 10vh;
+}
+.cart{
+    height:100px;
+    width:200px;
+    background-color:transparent;
+    background-color: rgb(166, 152, 179);
+    margin:10px;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    border: 1px solid black;
+    border-radius: 10px;
+    }

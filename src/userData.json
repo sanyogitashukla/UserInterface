@@ -1,0 +1,92 @@
+[{
+ "id":1,
+ "name":"Story Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"free",
+ "image":"book.jpg"
+
+},
+{
+ "id":2,
+ "name":"Comedy Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"free",
+ "image":"book.jpg"
+
+},
+{
+ "id":3,
+ "name":"Drama Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"free",
+ "image":"book.jpg"
+
+},
+{
+ "id":4,
+ "name":"LifeDocumentry Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"Dr. A. P. J. Abdul Kalam",
+ "image":"book.jpg"
+
+},
+{
+ "id":5,
+ "name":"Food Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"Explore Your Food right or wrong",
+ "image":"book.jpg"
+
+},
+{
+ "id":6,
+ "name":"LoveStory Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"free",
+ "image":"book.jpg"
+
+},
+{
+ "id":7,
+ "name":"Habits Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"Change Your Habits",
+ "image":"book.jpg"
+
+},
+{
+ "id":8,
+ "name":"AIinfo Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":0,
+ "category":"Informations about AI",
+ "image":"book.jpg"
+
+},
+{
+ "id":9,
+ "name":"Music Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":50,
+ "category":"Music",
+ "image":"book.jpg"
+
+},
+{
+ "id":10,
+ "name":"Sports Books",
+ "title":"lorem, ipsum dolor sit amet contsectetur adivcghing elit",
+ "price":100,
+ "category":"Sports",
+ "image":"book.jpg"
+
+}
+
+]
